@@ -11,6 +11,7 @@
 
 准备一台纯净的 CentOS 7 系统，执行以下命令即可安装 PHP 7.3.8 + Swoole。
 ```bash
+yum install wget -y
 curl https://tql.ink/php.sh | bash -
 curl https://tql.ink/swoole.sh | bash -
 ```
@@ -21,7 +22,7 @@ curl https://tql.ink/swoole.sh | bash -
 安装 Python 3.6 以及 pip，然后安装 mutagen
 ```bash
 yum install python36 python36-pip -y
-pip install mutagen
+pip3 install mutagen
 ```
 将项目 clone 到本地
 ```bash
