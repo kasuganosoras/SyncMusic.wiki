@@ -50,9 +50,12 @@ php server.php
 ```javascript
 var ws_hostname = 'wss://example.com:810/';
 ```
-保存，然后将 `index.html` 复制到任意网站目录（`/data/wwwroot/your-website.com/` 替换为你的网站目录位置）
+保存，然后将 `index.html` 和另外两个文件复制到任意网站目录（`/data/wwwroot/your-website.com/` 替换为你的网站目录位置）
 ```bash
 cp index.html /data/wwwroot/your-website.com/
+# 这两个是表情包
+cp face.html /data/wwwroot/your-website.com/
+cp -R face/ /data/wwwroot/your-website.com/
 ```
 浏览器打开你的网站查看效果。
 
