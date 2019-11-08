@@ -26,3 +26,6 @@
 
 ## 房管登录
 输入 `房管登录 密码` 即可将当前客户端的 IP 地址设置为管理员 IP，拥有管理权限
+
+## 加黑名单
+输入 `加黑名单 关键字` 即可禁止指定音乐播放，详细可查看 [MusicBlacklist](https://github.com/kasuganosoras/SyncMusic/wiki/MusicBlacklist) 页面
